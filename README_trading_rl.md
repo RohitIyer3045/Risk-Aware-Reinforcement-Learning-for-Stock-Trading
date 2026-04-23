@@ -14,7 +14,7 @@
 
 ---
 
-# Risk-Aware Tabular Q-Learning for Single-Asset Trading
+## Project Files
 
 Files:
 - `trading_rl_core.py` — core simulator, Q-learning, baselines, metrics
